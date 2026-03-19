@@ -1,0 +1,6 @@
+Этап 0
+Гитхаб: 
+Этап 1
+Первичные метрики Largest Contentful Paint (LCP) 0.05 s
+Cumulative Layout Shift (CLS) 0
+Interaction to Next Paint (INP) 0 ms
